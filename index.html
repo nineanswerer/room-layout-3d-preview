@@ -1,19 +1,96 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><title>归家 · 全屋漫游</title>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>归家 · 全屋室内设计</title>
 <style>
-:root{--paper:#f5f2ea;--panel:#fbf9f3;--ink:#26372f;--quiet:#657268;--rule:#ddd8cc;--pine:#344d42;--clay:#9e5138;--sand:#eae3d8;--gutter:clamp(16px,4vw,64px);font:15px/1.6 "Microsoft YaHei","PingFang SC",sans-serif;color:var(--ink);background:var(--paper)}*{box-sizing:border-box}body{margin:0}button,a{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}button:focus-visible,a:focus-visible{outline:2px solid var(--clay);outline-offset:3px}a{color:var(--clay);text-underline-offset:4px}button[aria-pressed=true],button[aria-current=true]{background:var(--pine);color:white}img{display:block;width:100%}[hidden]{display:none!important}h1,h2,p{margin:0}.wrap{max-width:1560px;margin:auto;padding:0 var(--gutter)}header{border-bottom:1px solid var(--rule)}.bar{min-height:73px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-family:SimSun,serif;letter-spacing:3px;font-weight:bold;white-space:nowrap}.brand i{font:15px/1 sans-serif;letter-spacing:0;border-radius:7px;background:var(--pine);padding:9px;color:white}nav{display:flex;gap:5px}nav button,.chip{border-radius:7px;padding:8px 13px;white-space:nowrap}nav button:hover:not([aria-current=true]),.chip:hover:not([aria-pressed=true]){background:var(--sand)}.version{font-size:12px;color:var(--quiet);white-space:nowrap}.intro{display:flex;align-items:end;justify-content:space-between;padding:30px 0 20px;gap:20px}.kicker{display:block;color:var(--clay);font:600 11px/1.3 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase}.intro h1{margin-top:8px;font:500 clamp(33px,4.6vw,56px)/1.15 SimSun,"Songti SC",serif;letter-spacing:.03em}.intro p{margin-top:10px;color:var(--quiet);font-size:14px}.dot{width:8px;height:8px;background:#7e9773;border-radius:50%;display:inline-block;margin-right:5px}.frame{border:1px solid var(--rule);background:var(--panel);border-radius:15px;overflow:hidden;box-shadow:0 10px 34px #31291c0c}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,310px)}.hero{min-width:0;min-height:400px;aspect-ratio:1.55;position:relative;background:#aaa9a4}.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center}.tag{position:absolute;left:14px;top:14px;font-size:12px;background:#fbf9f2e8;border:1px solid #fff8;color:#49574d;border-radius:999px;padding:4px 10px;pointer-events:none}.side{display:flex;flex-direction:column;padding:24px 22px;min-width:0;gap:13px;border-left:1px solid var(--rule)}.side h2{font-size:24px;line-height:1.28}.side p{color:var(--quiet);font-size:14px}.cta{background:var(--pine);color:#fff;display:inline-block;width:fit-content;border-radius:8px;padding:10px 15px;margin-top:3px;font-weight:600}.cta:hover{background:#293e34}.list{display:grid;gap:0;margin:1px 0 0;padding:0;list-style:none}.list li{display:flex;gap:11px;align-items:baseline;padding:9px 0;border-top:1px solid var(--rule);font-size:13px}.list b{color:var(--clay);font-size:11px}.caption{font-size:12px;color:var(--quiet);padding:14px 0 22px}.caption a{margin-right:16px}.canvas{height:clamp(465px,63vh,820px);background:radial-gradient(ellipse at 48% 35%,#fbf8ef,#e3dfd3);position:relative;min-width:0}.stage{width:100%;height:100%;touch-action:none}.stage canvas{display:block;cursor:grab;touch-action:none}.stage canvas:active{cursor:grabbing}.stage-tools{position:absolute;z-index:3;bottom:14px;left:14px;right:14px;display:flex;justify-content:space-between;gap:7px;align-items:flex-end;pointer-events:none}.dock{display:flex;gap:4px;flex-wrap:wrap;background:#fcfaf5ee;border:1px solid var(--rule);border-radius:10px;padding:4px;box-shadow:0 3px 18px #31291c12;pointer-events:auto}.dock .chip{min-height:38px;font-size:13px}.canvas:fullscreen,.canvas.expanded{height:100%;width:100%}.canvas.expanded{position:fixed;inset:0;z-index:10}.roomgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.roomgrid .chip,.switch .chip{border:1px solid var(--rule);text-align:left;font-size:13px}.switch{display:flex;flex-wrap:wrap;gap:4px}.small{font-size:12px!important;color:var(--quiet)}.divider{padding-top:11px;border-top:1px solid var(--rule)}.planframe{position:relative;background:#aaa9a4;min-width:0;aspect-ratio:1.4}.planframe img{position:absolute;inset:0;height:100%;object-fit:contain}.planframe button{position:absolute;right:12px;top:12px;background:var(--panel);border-radius:8px;padding:8px 12px}.badge{display:inline-block;border-radius:4px;color:var(--clay);font-size:12px;letter-spacing:.08em}.loading{position:absolute;left:14px;top:14px;color:#49574d;background:#fbf9f2e8;border-radius:20px;padding:5px 11px}.roomlabel{position:absolute;left:14px;top:14px}.plan-note li{padding:10px 0}.footer{margin-top:19px;border-top:1px solid var(--rule);padding:13px 0 26px;color:var(--quiet);font-size:12px}dialog{width:min(94vw,1400px);border:none;border-radius:12px;padding:0;background:#232e28;color:white}dialog::backdrop{background:#19251fe0}dialog img{max-height:83dvh;object-fit:contain}dialog button{display:block;margin:8px auto;color:white;padding:5px 12px}#errorlink{margin-top:3px}
-@media(max-width:790px){.bar{flex-wrap:wrap;padding:10px var(--gutter);gap:6px}.brand{font-size:19px}nav{order:3;justify-content:space-between;width:100%}nav button{flex:1;padding:8px;font-size:13px}.intro{padding:18px 0 13px;align-items:start}.intro p{font-size:13px}.intro>.version{display:none}.split{grid-template-columns:1fr}.side{border-left:0;border-top:1px solid var(--rule);padding:17px}.hero{min-height:0;aspect-ratio:1.25}.hero>img{object-fit:contain}.canvas{height:clamp(310px,52svh,570px)}.stage-tools{left:7px;right:7px;bottom:7px}.dock{gap:1px;padding:2px}.dock .chip{font-size:12px;padding:6px 7px;min-height:34px}.roomgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.roomgrid .chip{text-align:center;padding:8px 4px}.footer{margin-top:13px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important}}
-</style></head>
-<body><header><div class="wrap bar"><div class="brand"><i aria-hidden="true">⌂</i>归家</div><nav aria-label="页面"><button data-tab="overview" aria-current="true">全屋概览</button><button data-tab="tour" aria-current="false">三维漫游</button><button data-tab="plan" aria-current="false">布局俯视</button></nav><div class="version"><span class="dot"></span>V4 新布局</div></div></header>
-<main class="wrap"><div class="intro"><div><span class="kicker" id="eyebrow">HOME WALKTHROUGH</span><h1 id="heading">回家，先看这一版</h1><p id="sub">坐北朝南，以新平面图为准。尺寸与设备仍待复核。</p></div><div class="version">2026.12 · 概念预览</div></div>
-<section id="overview" aria-label="全屋概览"><div class="frame split"><div class="hero"><img src="assets/v4-overview.png" alt="新版全屋鸟瞰，可见左右卧室、客厅、餐桌和北侧厨卫"><span class="tag">01 / 全屋鸟瞰</span></div><aside class="side"><span class="kicker">WHAT CHANGED</span><h2>新布局一眼看清</h2><p>从南门进屋，左边是主卧，右边是炕房；餐桌在北侧，厨卫分居两边。</p><button class="cta" data-go="tour">进入三维漫游&nbsp; ↗</button><ul class="list"><li><b>01</b> 东室做整面炕，衣柜沿东墙</li><li><b>02</b> 洗衣机进卫浴，洗手台在外</li><li><b>03</b> 北墙双水槽，餐桌保留六席</li></ul></aside></div></section>
-<section id="tour" hidden aria-label="三维漫游"><div class="frame split"><div class="canvas" id="canvasbox"><div class="stage" id="stage" aria-label="可拖动的三维模型"></div><span class="loading" id="msg" role="status">正在读取全屋模型…</span><span class="tag roomlabel" id="onroom" hidden>全屋 · 轴测</span><div class="stage-tools"><div class="dock"><button class="chip" id="zoomin" aria-label="放大">＋</button><button class="chip" id="zoomout" aria-label="缩小">−</button><button class="chip" id="reset">复位</button><button class="chip" id="full">全屏</button></div><div class="dock"><button class="chip" id="front" aria-pressed="false">显示南墙</button></div></div></div>
-<aside class="side"><span class="kicker">ROOM GUIDE</span><h2 id="roomtitle">全屋</h2><p id="roomcopy">从斜上方同时看入口、客餐厅和两侧房间。</p><div class="roomgrid" id="views"><button class="chip" data-view="all" aria-pressed="true">全屋</button><button class="chip" data-view="top" aria-pressed="false">正俯视</button><button class="chip" data-view="living" aria-pressed="false">客餐厅</button><button class="chip" data-view="master" aria-pressed="false">主卧</button><button class="chip" data-view="kang" aria-pressed="false">东室炕</button><button class="chip" data-view="kitchen" aria-pressed="false">厨房</button><button class="chip" data-view="bath" aria-pressed="false">卫浴</button></div>
-<div class="divider"><div class="switch"><button class="chip" id="furniture" aria-pressed="true">家具已显示</button></div><p class="small">拖动旋转，滚轮缩放，右键平移。手机用单指旋转、双指缩放和平移。</p></div><p class="small" id="errorlink" hidden><button class="chip" data-go="plan">改看布局俯视 ↗</button></p></aside></div></section>
-<section id="plan" hidden aria-label="布局俯视"><div class="frame split"><div class="planframe"><img src="assets/v4-plan.png" alt="新版全屋的俯视模型图，上北下南"><button id="enlarge">放大查看&nbsp; ↗</button></div><aside class="side"><span class="kicker">N ↑ / FLOOR PLAN</span><h2>从平面看动线</h2><p>上北下南，南侧中间是入户。这里展示三维模型生成的俯视图，不是施工图。</p><ul class="list plan-note"><li><b>01</b> 入户 → 客厅 → 六座餐桌</li><li><b>02</b> 右侧进厨房和东室炕房</li><li><b>03</b> 左侧进主卧，北端是卫浴</li></ul><button class="cta" id="tourtop">在三维里看正俯视&nbsp; ↗</button></aside></div></section>
-<div class="footer">炕台高度、厨卫设备尺寸与厨房东南圆形设备仍待确认。&nbsp; <a href="v3.html">查看旧版</a></div></main>
-<dialog id="big" aria-label="全屋俯视大图"><img src="assets/v4-plan.png" alt="放大的全屋俯视图"><button id="close">关闭</button></dialog>
+:root{--paper:#f7f5ef;--ink:#253931;--muted:#69726b;--clay:#9e4e31;--line:#d6d6ca;--edge:clamp(22px,3.6vw,80px);--serif:STZhongsong,STSong,"Songti SC","SimSun",serif;--ui:"Microsoft Yahei","PingFang SC",sans-serif}
+*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font:15px var(--ui);-webkit-font-smoothing:antialiased}body{margin:0}button,a{color:inherit;font:inherit;cursor:pointer}button{appearance:none;padding:0;border:none;background:none;transition:color .2s,background-color .2s,opacity .2s}button:hover,a:hover{color:var(--clay)}button:focus-visible,a:focus-visible{outline:3px solid #d99870;outline-offset:3px}button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}img{display:block;max-width:100%}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500}p{font-size:14px;color:#525e56;line-height:1.94;text-wrap:pretty}small{font:11px Arial,sans-serif;letter-spacing:2px;color:var(--clay);font-weight:600}.serif{font-family:var(--serif)}
+header{display:flex;align-items:center;justify-content:space-between;height:clamp(70px,9.7vh,104px);padding:0 var(--edge);border-bottom:1px solid var(--line);gap:20px}
+.brand{display:flex;align-items:center;gap:13px;flex-shrink:0}.brand svg{width:38px;height:38px}.brand b{font:500 32px/1 var(--serif);letter-spacing:5px}.brand span{font-size:12px;letter-spacing:2px;color:var(--muted);padding-left:18px;border-left:1px solid #bfc2b9}
+nav{display:flex;height:100%;align-items:stretch;gap:clamp(22px,3.3vw,66px)}nav button{font-size:14px;letter-spacing:1px;position:relative;white-space:nowrap}nav .on{color:var(--clay);font-weight:600}nav .on:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;background:var(--clay)}.status{font-size:12px;letter-spacing:1.3px;color:#7c7667}.status:before{content:'';width:6px;height:6px;background:#ad6144;display:inline-block;vertical-align:2px;border-radius:50%;margin-right:10px}
+main{max-width:2200px;margin:auto;padding:clamp(18px,3.2vh,52px) var(--edge) 22px}
+section[hidden],*[hidden]{display:none!important}.showcase{display:grid;grid-template-columns:minmax(0,1fr) clamp(265px,22.5vw,392px);column-gap:clamp(32px,3.6vw,70px)}.imagebox,.modelbox{position:relative;background:#e8e5dc;overflow:hidden}.imagebox{cursor:zoom-in}.imagebox>img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}.imagebox.hero{height:clamp(420px,min(67vh,45vw),1040px);background:#e6e1d7}.hero>img{object-fit:cover;object-position:center 55%}.hero.frame>img{object-fit:contain}.hero.frame{background:#eae7de}.iconbtn{display:grid;place-items:center;border:1px solid #c4c7bb;width:40px;height:40px;border-radius:50%}.iconbtn:hover{background:var(--ink);color:white;border-color:var(--ink)}.enlarge{position:absolute;right:16px;top:16px;background:#f8f7f1e8;color:var(--ink);border:0;box-shadow:0 1px 8px #302c2314}.switch{display:inline-flex;background:var(--paper);padding:4px;gap:1px;border:1px solid #d8d6c9;border-radius:5px;max-width:100%}.switch button{font-size:13px;padding:8px 15px;white-space:nowrap;border-radius:3px}.switch .on{color:#fffdf5;background:var(--ink)}
+#variants{position:absolute;left:18px;bottom:18px;box-shadow:0 2px 12px #221f1a16;background:#fbf9f2ed;border:0;cursor:auto}
+.detail{display:flex;flex-direction:column;min-height:0;justify-content:center;align-items:flex-start}.label{display:flex;gap:12px;align-items:center;font-size:11px;letter-spacing:2.5px;color:var(--clay);font-family:Arial,var(--ui);font-weight:600}.label:before{content:"";width:26px;height:1px;display:inline-block;background:currentColor}h1{font-size:clamp(32px,3.08vw,60px);letter-spacing:.04em;margin:clamp(13px,1.8vh,25px) 0 clamp(16px,2.7vh,40px);line-height:1.19}.detail>p{font-size:clamp(14px,1.05vw,17px);line-height:1.95}
+.facts{width:100%;margin:clamp(17px,3.1vh,42px) 0;border-top:1px solid var(--line)}.facts div{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding:clamp(10px,1.6vh,22px) 0;gap:8px;font-size:13px;color:#626c64}.facts strong{color:var(--ink);font:500 clamp(15px,1.16vw,19px) Georgia,var(--ui);text-align:right}.step{display:flex;align-items:center;gap:10px;width:100%}.count{margin-right:auto;display:flex;align-items:baseline;gap:9px;font:italic 17px Georgia;color:#8b8c81}.count strong{font:400 27px Georgia;color:var(--ink)}.rail{display:flex;overflow-x:auto;gap:clamp(9px,1.15vw,22px);margin-top:clamp(17px,3vh,44px);padding:0 0 6px;scrollbar-width:thin;scrollbar-color:#cecfc3 transparent;scroll-snap-type:x proximity}.thumb{flex:1 0 88px;display:flex;align-items:flex-start;flex-direction:column;gap:9px;scroll-snap-align:start;text-align:left;font-size:13px;color:#525c56}.thumb img{width:100%;aspect-ratio:1.69;object-fit:cover;filter:saturate(.78);opacity:.79}.thumb.on{color:var(--clay);font-weight:bold}.thumb.on img,.thumb:hover img{opacity:1;filter:none}.thumb.on img{outline:2px solid var(--clay);outline-offset:-2px}.thumb span{white-space:nowrap}
+.full{height:calc(100svh - clamp(70px,9.7vh,104px) - clamp(18px,3.2vh,52px) - 30px);min-height:535px}.full .detail{justify-content:center}.foot{font-size:12px;line-height:1.8;color:#7d796d}.modelbox{border:1px solid var(--line);touch-action:none;background:radial-gradient(ellipse,#f8f7f1 10%,#dfded4 100%)}#stage{position:absolute;inset:0}#stage canvas{display:block;width:100%;height:100%;cursor:grab}#stage canvas:active{cursor:grabbing}.dock{position:absolute;bottom:17px;left:0;right:0;display:flex;justify-content:center;pointer-events:none;gap:6px}.dock button{pointer-events:auto;background:#fcfbf5ef;border:1px solid #d7d6ca;min-width:42px;height:39px;padding:0 13px;font-size:13px;border-radius:3px}.dock button.on{background:var(--ink);color:white}.toggle{display:flex;align-items:center;justify-content:space-between;gap:7px;width:100%;font-size:13px;margin-top:18px}.toggle button{font-size:12px;padding:7px 11px}.toggle+.foot{margin-top:25px}.loading{position:absolute;inset:38% 11% auto;text-align:center;font-size:14px;color:#665e52;line-height:2}.jump{font-size:13px;color:var(--clay);border-bottom:1px solid;padding:5px 0}
+.plan{background:var(--paper);border:1px solid var(--line)}.plan.dark{background:#22282f}#maps .switch{margin-bottom:20px}#maps .switch button{padding-inline:13px}
+.notes{max-width:1570px;margin:auto;padding:10px 0 40px}.intro{display:grid;grid-template-columns:1.05fr 1fr;gap:6%;align-items:center}.intro img{aspect-ratio:1.52;object-fit:cover;width:100%}.intro p{max-width:39em}.notebody{display:grid;grid-template-columns:1fr 1.12fr;gap:6%;margin:48px 0}.notehead{font-size:26px;margin:10px 0 20px}.notebody figure{display:grid;grid-template-columns:1fr 1fr;gap:13px}.notebody img{width:100%;height:210px;object-fit:cover;object-position:center 33%}.notebody figcaption{font-size:12px;line-height:1.9;color:var(--muted);margin:8px 0}.notebody p{font-size:14px}.check{border-top:1px solid var(--line);padding:15px 0;display:grid;grid-template-columns:100px 1fr;gap:16px;font-size:14px;line-height:1.8}.check b{font-weight:500;color:var(--clay)}.swatches{display:flex;gap:9px;margin:27px 0 0;width:100%}.swatches div{flex:1;font-size:12px;color:#616c64;text-align:center}.swatches i{display:block;height:44px;margin-bottom:9px;border:1px solid #00000009}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;margin:0;background:#171c19;color:white;overflow:hidden}dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#141917}.bigimage{width:100%;flex:1;position:relative;overflow:hidden;min-height:0;touch-action:none;cursor:zoom-in}.bigimage img{width:100%;height:100%;object-fit:contain;transform-origin:50% 50%;pointer-events:none}.bigtools{height:62px;display:flex;align-items:center;justify-content:center;gap:16px;padding:0 20px}.bigtools button:hover{color:#fdc5a6}.bigtools .iconbtn{border-color:#ffffff45}.bigtools span{font-size:14px;letter-spacing:1px}.bigtools b{font-weight:400;color:#bdc9bd;font-size:12px}.bigtools #close{position:absolute;top:16px;right:16px;color:#fff;background:#222b26c9}
+@media(min-width:1700px){.thumb{font-size:15px}.detail>p{font-size:17px}.hero{min-height:660px}}
+@media(max-width:1100px){.brand span{display:none}.showcase{column-gap:25px}nav{gap:24px}.toggle{font-size:13px}.status{font-size:11px}.hero>img{object-fit:contain}.thumb{flex-basis:95px}.imagebox.hero{background:#e8e5dc}.full{min-height:555px}}
+@media(max-width:820px){:root{--edge:18px}header{flex-wrap:wrap;height:auto;gap:0;padding-top:15px}.brand b{font-size:26px}.brand svg{width:30px;height:30px}.brand span{display:block;font-size:11px;padding-left:10px}.brand{gap:9px}nav{order:3;width:100%;gap:0;justify-content:space-between;height:51px}nav button{font-size:13px;letter-spacing:.5px}.showcase,.intro,.notebody{display:flex;flex-direction:column;gap:22px}main{padding-top:16px}.imagebox.hero,.plan{height:auto;aspect-ratio:1.49;width:100%;min-height:0}.hero>img{object-fit:contain}.imagebox.hero.frame{aspect-ratio:1.31}.detail{position:relative;width:100%}.detail>p{font-size:14px}.detail h1{font-size:30px;margin:13px 0}.facts{display:flex;flex-wrap:wrap;border-top:0;margin:16px 0 0}.facts div{margin-right:23px;border:0;flex-direction:column;gap:5px;padding:0}.facts div:last-child{margin-right:0}.facts strong{font-size:15px;text-align:left}.step{position:absolute;top:0;right:0;width:auto;gap:8px}.step .iconbtn{width:32px;height:32px}.step .count{font-size:13px;gap:4px}.step .count strong{font-size:18px}.rail{margin-top:22px}.thumb{flex-basis:108px}.enlarge{top:9px;right:9px;width:34px;height:34px}#variants{left:9px;bottom:9px;padding:3px}#variants button{font-size:12px;padding:6px 10px}.full{height:auto;min-height:0}.modelbox{height:clamp(305px,55svh,640px)}.dock{bottom:10px}.dock button{padding:0 9px;min-width:35px;font-size:12px}.notebody{margin-top:23px}.notebody img{height:180px}.intro h1{font-size:29px}.check{grid-template-columns:82px 1fr;gap:10px}.full .foot{margin-top:16px}#maps .switch{margin-bottom:2px}.notebody{gap:30px}.jump{margin-top:8px}.bigtools{gap:7px;padding:5px}.bigtools button{width:32px;height:32px}.bigtools span{font-size:12px}.bigtools b{display:none}}
+@media(max-width:390px){.brand span{display:none}.step .count{display:none}.thumb{flex-basis:93px}.status{font-size:10px}.facts div{margin-right:13px}}
+</style><meta name="robots" content="noindex, nofollow, noarchive"><meta name="release" content="home-full-share-v2"></head>
+<body>
+<header>
+<button class="brand" onclick="page(0);photo(0)" aria-label="归家首页"><svg viewBox="0 0 40 40" style="stroke:none"><rect x="1" y="1" width="38" height="38" rx="2" fill="#435e61"/><g fill="#f5f1e6"><path id="petal" d="M18 18 Q7 19 5 5 Q19 7 18 18 M22 22 Q33 21 35 35 Q21 33 22 22"/><use href="#petal" transform="rotate(90 20 20)"/><circle cx="20" cy="20" r="2"/></g></svg><b>归家</b><span>老屋室内设计</span></button>
+<nav><button class="on" onclick="page(0)">空间影集</button><button onclick="page(1)">三维看房</button><button onclick="page(2)">家具布置</button><button onclick="page(3)">设计依据</button></nav><span class="status">V4 新图 · 待复尺</span>
+</header>
+<main>
+<section id="gallery"><div class="showcase">
+<div class="imagebox hero" id="hero" onclick="expand('mainphoto')"><img id="mainphoto" alt=""><button class="iconbtn enlarge" aria-label="放大查看" data-icon="expand"></button><div class="switch" id="variants" onclick="event.stopPropagation()"></div></div>
+<div class="detail"><div class="label" id="place"></div><h1 id="title"></h1><p id="copy"></p><div id="numbers" class="facts"></div><div class="step"><div class="count"><strong id="idx"></strong> / <span id="total"></span></div><button class="iconbtn" aria-label="上一张" data-icon="prev" onclick="move(-1)"></button><button class="iconbtn" aria-label="下一张" data-icon="next" onclick="move(1)"></button></div></div>
+</div><div class="rail" id="rail"></div></section>
+<section hidden id="space"><div class="showcase full">
+<div class="modelbox"><div id="stage"></div><p class="loading" id="loading">正在载入室内模型…</p>
+<div class="dock"><button onclick="reframe('angle')" class="on" id="angle">全屋</button><button onclick="reframe('top')" id="top">俯视</button><button onclick="reframe('dining')" id="dining">餐区</button><button aria-label="缩小" onclick="zoom3(1.22)">－</button><button aria-label="放大" onclick="zoom3(.82)">＋</button><button aria-label="复位" onclick="reset3()" data-icon="reset"></button></div></div>
+<div class="detail"><div class="label">SPATIAL MODEL</div><h1>全屋模型</h1><p>拖动旋转，滚轮缩放，右键平移。触屏可用双指缩放和平移。</p>
+<div class="toggle">入口侧墙<div class="switch" id="cut"><button class="on" onclick="change3('cut',0)">剖切</button><button onclick="change3('cut',1)">完整</button></div></div>
+<div class="toggle">餐桌座位<div class="switch" id="seats"><button onclick="change3('seats',0)">四席</button><button class="on" onclick="change3('seats',1)">六席</button></div></div>
+<div class="toggle">室内陈设<div class="switch" id="stuff"><button class="on" onclick="change3('stuff',0)">显示</button><button onclick="change3('stuff',1)">隐藏</button></div></div>
+<p class="foot" id="walk"></p><p class="foot">互动模型省略顶棚、过梁、窗帘和部分吊柜，材质作简化。光影和木纹可在空间影集查看。</p></div></div></section>
+<section hidden id="maps"><div class="showcase full"><div class="imagebox plan" id="sheet" onclick="expand('drawing')"><img id="drawing" alt="家具布置图"><button class="iconbtn enlarge" aria-label="放大图纸" data-icon="expand"></button></div>
+<div class="detail"><div class="switch" id="mapnav"><button onclick="plan(0)">全屋方案</button></div><h1 id="mapname"></h1><p id="maptext"></p><div class="facts" id="mapfacts"></div><p class="foot">尺寸按新图比例示意，未经过现场复尺，不可据此施工或订货。</p></div></div></section>
+<section id="notes" hidden class="notes">
+<div class="intro"><img loading="lazy" data-src="lounge" alt="回望入户的蓝白拼花"><div><div class="label">MATERIAL STUDY</div><h1>门前的一块花砖</h1><p>旧屋里，蓝白格和小花纹铺满了地面。新方案把图案缩到进门的一步之内。暖白窗框、浅色石地和木门接住窗光，客厅用橄榄绿与陶土红，卧室换成暖木和棉麻。</p><div class="swatches"><div><i style="background:#eee8dd"></i>暖白</div><div><i style="background:#bf9166"></i>橡木</div><div><i style="background:#828468"></i>橄榄绿</div><div><i style="background:#ab5a3b"></i>陶土红</div><div><i style="background:#4b6875"></i>靛蓝釉</div></div></div></div>
+<div class="notebody"><div><small>01 / 方案说明</small><h2 class="notehead">公开版只展示设计效果</h2><p>可查看全屋布局、家具和材质。原始设计图和现场影像未公开。展示尺寸未实测，请勿据此施工或下单。 <a href="v3.html">查看旧布局</a></p><button class="jump" onclick="page(2);plan(0)">查看全屋方案平面图</button></div>
+<div><small>02 / 现场核对</small><h2 class="notehead">决定如何落地的五项尺寸</h2>
+<div class="check"><b>比例</b><p>先量入户洞口、主卧两面完成墙之间的宽度与全屋进深。分别核对横纵比例。模型暂按净高 2.80 米，还需要梁底、窗台和门洞高度。</p></div>
+<div class="check"><b>右侧房间</b><p>东室按新方案放整面炕。现场需确认炕台高度、进深、边沿做法及门口净宽。</p></div>
+<div class="check"><b>就餐动线</b><p>原图是六席，按真实椅宽试摆，拉开椅子后再检查冰箱开门和端菜路线。网页同时保留四席作比较。</p></div>
+<div class="check"><b>卧室收纳</b><p>核对主卧的床尾通道、梳妆台和东室衣柜进深，复尺时计入轨道与把手的凸出量。</p></div>
+<div class="check"><b>水电与门窗</b><p>核实排水、排烟、洗衣机进深和壁挂炉检修位置。厨房东南圆形设备仅按图占位，实际用途待确认。</p></div></div></div>
+</section>
+</main>
+<dialog id="big"><div class="bigimage" id="zoomarea"><img id="zoomimg" alt=""></div><div class="bigtools"><button class="iconbtn" onclick="jumpBig(-1)" data-icon="prev" aria-label="上一张"></button><span id="biglabel"></span><button class="iconbtn" onclick="jumpBig(1)" data-icon="next" aria-label="下一张"></button><b>滚轮缩放 · 拖动平移</b><button class="iconbtn" onclick="mag(.77)" aria-label="缩小">－</button><button class="iconbtn" onclick="mag(1.3)" aria-label="放大">＋</button><button class="iconbtn" id="close" onclick="$('big').close()" data-icon="x" aria-label="退出"></button></div></dialog>
+<script>const pics={"morning":"media-v4/morning.jpg","evening":"media-v4/evening.jpg","lounge":"media-v4/lounge.jpg","entry":"media-v4/entry.jpg","tv":"media-v4/tv.jpg","four":"media-v4/four.jpg","six":"media-v4/six.jpg","table":"media-v4/table.jpg","master":"media-v4/master.jpg","wardrobe":"media-v4/wardrobe.jpg","kang":"media-v4/kang.jpg","kitchen":"media-v4/kitchen.jpg","bath":"media-v4/bath.jpg","axon":"media-v4/axon.png","top":"media-v4/top.png","plan":"media-v4/top.png"};</script>
+<script>
+const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
+const icons={prev:'M15 4l-8 8 8 8',next:'M9 4l8 8-8 8',x:'M5 5L19 19M5 19L19 5',expand:'M4 10V4H10 M14 4H20V10 M20 14V20H14 M10 20H4V14',reset:'M3 4v6h6M4 9a8.5 8.5 0 1 1 .5 7'};
+all('[data-icon]').forEach(e=>e.innerHTML='<svg viewBox="0 0 24 24"><path d="'+icons[e.dataset.icon]+'"/></svg>');
+all('[data-src]').forEach(e=>e.src=pics[e.dataset.src]);
+const views=[["morning","客餐厅","LIVING & DINING","客餐厅","从南门进来，方茶几和单椅留在客厅，三人沙发靠东侧。再往北，圆桌连接两侧的厨卫。","摆设|方茶几 · 单椅","餐桌|六席",[["morning","日景"],["evening","晚景"]]],["lounge","入户","ENTRANCE","进门第一步","入户在南侧，两侧是窗，门内保留蓝白花砖。入口往北是客餐厅，卧室在两边。","入户|南侧居中","地面|蓝白拼花",[["lounge","回望入户"],["entry","进门看厅"]]],["tv","电视墙","MEDIA WALL","悬浮电视柜","电视与悬柜沿主卧隔墙布置，向东面对沙发。茶几改成长方形，入户一侧留出走动空间。","位置|主卧外墙","茶几|长方形"],["six","餐厅","ROUND TABLE","圆桌与六席","新图的常用布置为六席。也可以对照临时撤掉两把椅子的四席摆法，看看门口是否更宽松。","设计图|六席","四席|仅对照",[["six","六席"],["four","四席对照"],["table","看向厨房"]]],["master","主卧","MAIN BEDROOM","主卧","床头仍靠客厅侧隔墙，床头柜在两边。衣柜和梳妆台沿西侧布置。","床头|靠内侧墙","收纳|西墙衣柜与梳妆台",[["master","床头"],["wardrobe","衣柜"]]],["kang","东室炕","EAST ROOM","南窗下的炕","东室沿南窗改为整面炕，不再摆旧版的日床和书桌；衣柜挪到东墙。炕台高度先按示意显示。","炕位|南窗下","柜位|沿东墙"],["kitchen","厨房","KITCHEN","北墙一字厨房","双水槽在北墙靠左，双灶在右，壁挂炉靠东侧。冰箱留在餐区和厨房之间。","洗涤|双水槽","待确认|东南圆形设备"],["bath","卫生间","BATHROOM","卫浴与外置洗手台","马桶和洗衣机在卫浴内，洗手台在隔墙外侧，朝向客餐厅。","卫浴内|马桶 · 洗衣机","卫浴外|洗手台"],["axon","全屋鸟瞰","WHOLE HOUSE","全屋鸟瞰","坐北朝南，入口在下方。斜俯适合看空间关系，正俯适合核对门洞、炕面和家具位置。","比例|按新图推算","尺寸|待现场复测",[["axon","斜俯"],["top","正俯"]]]];
+let current=0,variant=0,mapIndex=0,tab=0;
+const fmt=n=>String(n).padStart(2,'0');
+function facts(a,b){return [a,b].map(s=>{let [x,y]=s.split('|');return '<div><span>'+x+'</span><strong>'+y+'</strong></div>'}).join('')}
+function mark(sel,i){all(sel).forEach((b,j)=>{b.classList.toggle('on',i===j);b.setAttribute('aria-pressed',i===j)})}
+function page(i){tab=i;mark('nav button',i);all('main>section').forEach((s,j)=>s.hidden=i!==j);window.scrollTo(0,0);if(i===1)boot3()}
+$('rail').innerHTML=views.map(([k,t],i)=>'<button onclick="photo('+i+')" class="thumb"><img loading="lazy" src="'+pics[k]+'" alt=""><span>'+t+'</span></button>').join('');
+function photo(i,v=0){
+ current=(i+views.length)%views.length;variant=v;
+ const [k,t,code,title,desc,f1,f2,vs]=views[current];
+ $('mainphoto').src=pics[vs?vs[v][0]:k];$('mainphoto').alt=t+(vs?' · '+vs[v][1]:'');$('place').textContent=code;$('title').textContent=title;$('copy').textContent=desc;$('numbers').innerHTML=facts(f1,f2);$('idx').textContent=fmt(current+1);$('total').textContent=fmt(views.length);
+ $('hero').classList.toggle('frame',['bath','kitchen','axon'].includes(k));$('variants').hidden=!vs;
+ $('variants').innerHTML=vs?vs.map((a,j)=>'<button onclick="photo(current,'+j+')">'+a[1]+'</button>').join(''):'';
+ mark('#variants button',v);mark('.thumb',current);
+ const r=$('rail'),b=r.children[current];if(b.offsetLeft+b.offsetWidth>r.scrollLeft+r.clientWidth+r.offsetLeft||b.offsetLeft-r.offsetLeft<r.scrollLeft)r.scrollLeft=b.offsetLeft-r.offsetLeft-r.clientWidth/2+b.offsetWidth/2;
+}
+function move(d){photo(current+d)}
+const plans=[['plan','全屋平面','由 V4 方案模型生成，上北下南。可核对南门、东房整面炕，以及北侧厨卫的位置。','比例状态|未实测','用途|布局预览']];
+function plan(i){mapIndex=0;const [k,t,p,a,b]=plans[mapIndex];$('drawing').src=pics[k];$('drawing').alt=t;$('mapname').textContent=t;$('maptext').textContent=p;$('mapfacts').innerHTML=facts(a,b);$('sheet').classList.toggle('dark',mapIndex>0);mark('#mapnav button',mapIndex)}
+let scale=1,dx=0,dy=0,grab=null,kind='mainphoto';function magnify(){const r=$('zoomarea').getBoundingClientRect(),edge=(v,w)=>Math.max(-w*(scale-1)/2,Math.min(w*(scale-1)/2,v));dx=edge(dx,r.width);dy=edge(dy,r.height);$('zoomimg').style.transform='translate('+dx+'px,'+dy+'px) scale('+scale+')';$('zoomarea').style.cursor=scale>1?'grab':'zoom-in'}
+function mag(k){scale=Math.max(1,Math.min(5,scale*k));magnify()}
+function expand(id){kind=id;$('zoomimg').src=$(id).src;$('zoomimg').alt=$(id).alt;$('biglabel').textContent=$(id).alt;if(!$('big').open)$('big').showModal();dx=dy=0;scale=1;magnify()}
+function jumpBig(d){if(kind==='drawing')plan(mapIndex+d);else move(d);expand(kind)}
+$('zoomarea').onwheel=e=>{e.preventDefault();mag(e.deltaY>0?.87:1.15)};
+$('zoomarea').onpointerdown=e=>{grab=[e.clientX,e.clientY,dx,dy];e.currentTarget.setPointerCapture(e.pointerId)};
+$('zoomarea').onpointermove=e=>{if(!grab)return;dx=grab[2]+e.clientX-grab[0];dy=grab[3]+e.clientY-grab[1];magnify()};
+$('zoomarea').onpointerup=e=>{if(grab&&Math.abs(grab[0]-e.clientX)+Math.abs(grab[1]-e.clientY)<5)mag(scale>1?.1:1.8);grab=null};$('zoomarea').onpointercancel=()=>grab=null;
+document.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){const d=e.key==='ArrowLeft'?-1:1;if($('big').open)jumpBig(d);else if(!tab)move(d);else if(tab===2)plan(mapIndex+d)}};
+photo(0);plan(0);
+
+
+</script>
 <script>/**
  * @license
  * Copyright 2010-2021 Three.js Authors
@@ -4696,103 +4773,57 @@
 } )();
 </script>
 
-
-
-
-<script>
-let renderer,scene,camera,controls,model,started=false,visibleFront=false,visibleFurniture=true,tab='overview',current='all',animation=0;
-const by=id=>document.getElementById(id), box=by('canvasbox'), el=by('stage');
-const pageCopy={overview:['HOME WALKTHROUGH','回家，先看这一版','坐北朝南，以新平面图为准。尺寸与设备仍待复核。'],tour:['INTERACTIVE MODEL','三维看房','选一个房间近看，也可以自己转动模型。'],plan:['LAYOUT OVERVIEW','全屋布局','用俯视图核对门、家具和过道的相对位置。']};
-const views={
- all:[[12.9,10.4,12.4],[5.62,.52,-3.52],'全屋','从斜上方同时看入口、客餐厅和两侧房间。'],
- top:[[5.62,22,-3.43],[5.62,0,-3.50],'正俯视','上北下南。从这里看门洞、房间和家具之间的距离。'],
- living:[[5.9,8.4,6.0],[5.67,.2,-3.35],'客餐厅','入口内侧是方茶几和单椅，往北是六座圆桌。'],
- master:[[-2.2,7.2,4.6],[1.98,.35,-2.35],'主卧','西墙为衣柜和梳妆台，床头靠客厅侧隔墙。'],
- kang:[[13.8,6.4,5.2],[9.05,.35,-2.0],'东室炕','南窗下一整面炕，衣柜沿东墙。炕台高度暂为示意。'],
- kitchen:[[13.1,8.0,-10.6],[9.2,.36,-5.52],'厨房','双水槽靠北窗，双灶和壁挂炉在东侧。'],
- bath:[[-2.4,7.5,-10.6],[1.91,.25,-5.46],'卫浴','洗衣机和马桶在里面，洗手台靠外侧隔墙。']
-};
-function flag(id,on){by(id).setAttribute('aria-pressed',String(on))}
-function go(k){
- tab=k;
- document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==k);
- document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.tab===k)));
- let c=pageCopy[k];by('eyebrow').textContent=c[0];by('heading').textContent=c[1];by('sub').textContent=c[2];
- document.documentElement.dataset.tab=k;
- if(k==='tour'){if(!started)boot();else resize();}
+<script>let renderer,world,camera,control,model,started=false,caps,currentView='angle',options={cut:0,seats:1,stuff:0};
+function render3(){if(renderer&&tab===1)renderer.render(world,camera)}
+function change3(k,v){options[k]=v;if(k==='stuff'&&v===1){mark('#seats button',options.seats)}
+if(k==='seats')options.stuff=0;
+for(const key in options)mark('#'+key+' button',options[key]);
+$('walk').textContent=options.stuff?'隐藏室内陈设，查看主要墙体和门窗开口。':options.seats?'六席是新设计图的摆法。可以切换四席，看门口和餐桌之间的空间变化。':'四席是对照摆法，桌子和其他家具不变。';
+if(!model)return;
+model.traverse(o=>{if(!o.isMesh)return;let part=o.userData.part||o.name.split('_')[0],shell=['Shell','Facade'].includes(part);
+o.visible=(part!=='Overhead'&&(!options.stuff||shell)&&(part!=='Extra'||options.seats===1));
+if(part==='Facade'&&!options.cut)o.visible=false;
+});caps.visible=!options.cut;render3()}
+function reset3(){options={cut:0,seats:1,stuff:0};change3('cut',0);reframe('angle')}
+function zoom3(m){if(!camera)return;let d=camera.position.clone().sub(control.target).multiplyScalar(m);camera.position.copy(control.target.clone().add(d));control.update();render3()}
+function resize3(){if(!renderer||tab!==1)return;const w=$('stage').clientWidth,h=$('stage').clientHeight;if(!w||!h)return;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false);render3()}
+function reframe(v){if(!camera)return;currentView=v;['angle','top','dining'].forEach(k=>$(k).classList.toggle('on',k===v));resize3();
+const d=Math.max(v==='angle'?12.2:10.5,14/camera.aspect)/(2*Math.tan(camera.fov*Math.PI/360));
+const target=new THREE.Vector3(5.617,.80,-3.50);if(v==='dining')target.set(5.5,.81,-5.13);
+let offset=new THREE.Vector3(.115,.94,.51);if(v==='top')offset.set(0,1,.0001);if(v==='dining')offset.set(.13,.8,.67);
+camera.position.copy(target).add(offset.normalize().multiplyScalar(v==='dining'?d*.42:d));control.target.copy(target);control.update();render3()}
+let plane3;
+async function boot3(){if(started){resize3();return}started=true;change3('seats',1);
+try{
+ const el=$('stage');
+ world=new THREE.Scene();
+ camera=new THREE.PerspectiveCamera(32,1,.05,180);
+ renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'high-performance'});
+ renderer.setPixelRatio(Math.min(window.devicePixelRatio,1.65));
+ renderer.outputEncoding=THREE.sRGBEncoding;renderer.localClippingEnabled=true;
+ renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+ el.appendChild(renderer.domElement);control=new THREE.OrbitControls(camera,renderer.domElement);control.maxPolarAngle=Math.PI*.49;control.minDistance=2;control.maxDistance=70;control.screenSpacePanning=true;control.addEventListener('change',render3);
+ let sun=new THREE.DirectionalLight(0xfff3df,.47);sun.position.set(.06,16,3);sun.target.position.set(5.617,0,-3.5);world.add(sun.target);sun.castShadow=true;
+ Object.assign(sun.shadow.camera,{left:-8.2,right:8.2,bottom:-8.2,top:8.2,near:.5,far:39});sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.00012;sun.shadow.normalBias=.012;
+ world.add(sun,new THREE.HemisphereLight(0xfffcf7,0xd4cabb,.641));
+ let l2=new THREE.DirectionalLight(0xd6ebff,.174);l2.position.set(6,5,-6);world.add(l2);
+ let floor=new THREE.Mesh(new THREE.PlaneGeometry(70,70),new THREE.ShadowMaterial({opacity:.155}));floor.rotation.x=-Math.PI/2;floor.position.set(5.617,-.222,-3.5);floor.receiveShadow=true;world.add(floor);
+ plane3=new THREE.Plane(new THREE.Vector3(0,-1,0),.719);
+ caps=new THREE.Group();world.add(caps);
+ const capmat=new THREE.MeshStandardMaterial({color:0xded7c9,roughness:1});
+ function cap(x1,x2,y1,y2){let m=new THREE.Mesh(new THREE.BoxGeometry(x2-x1,.65,y2-y1),capmat);m.position.set((x1+x2)/2,.322,-(y1+y2)/2);m.receiveShadow=true;caps.add(m)}
+ cap(0,5.038,0,.39);cap(6.196,11.234,0,.39);
+ reframe('angle');
+ const embedded=document.getElementById("offlineModel");let buf;if(embedded){buf=Uint8Array.from(atob(embedded.textContent.trim()),s=>s.charCodeAt(0));}else{const res=await fetch("assets/room-v4.glb.gz");if(!res.ok)throw Error("模型未能下载");buf=new Uint8Array(await res.arrayBuffer());}
+ let array=buf.buffer;
+ if(buf[0]===31)array=await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ const r=await new Promise((resolve,reject)=>new THREE.GLTFLoader().parse(array,'',resolve,reject));model=r.scene;
+ model.traverse(o=>{if(!o.isMesh)return;o.castShadow=!o.material.transparent;o.receiveShadow=true;
+ if(o.material.transparent)o.material.depthWrite=false;
+ if(/Shell|Facade/.test(o.name))o.material=o.material.clone()});
+ world.add(model);change3('cut',options.cut);$('loading').hidden=true;document.documentElement.dataset.model='ready';
+ window.addEventListener('resize',()=>{if(tab===1)reframe(currentView)});
+ }catch(e){console.error(e);$('loading').innerHTML='当前浏览器未能启动三维视图。<br>可在新版 Chrome 或 Edge 中启用硬件加速。<br><button class="jump" onclick="page(0);photo(8)">查看全屋鸟瞰图</button>'}
 }
-function draw(){if(renderer&&tab==='tour')renderer.render(scene,camera)}
-function setView(k,smooth=true){
- current=k;
- let v=views[k];by('roomtitle').textContent=v[2];by('roomcopy').textContent=v[3];by('onroom').textContent=k==='all'?'全屋 · 轴测':v[2];document.documentElement.dataset.view=k;
- document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===k)));
- if(!camera)return;
- cancelAnimationFrame(animation);
- const ratio=Math.max(.48,camera.aspect||1.60);
- const dest=new THREE.Vector3(...v[0]),target=new THREE.Vector3(...v[1]);
- if(k==='all'||k==='top'){ const fac=ratio<1.38?1.38/ratio:1;dest.sub(target).multiplyScalar(fac).add(target); }
- if(!smooth||matchMedia('(prefers-reduced-motion: reduce)').matches){camera.position.copy(dest);controls.target.copy(target);controls.update();draw();return;}
- const pos=camera.position.clone(),look=controls.target.clone(),start=performance.now();
- const tick=t=>{const u=Math.min(1,(t-start)/360),a=u*u*(3-2*u);camera.position.lerpVectors(pos,dest,a);controls.target.lerpVectors(look,target,a);controls.update();draw();if(u<1)animation=requestAnimationFrame(tick)};
- animation=requestAnimationFrame(tick);
-}
-function resize(){
- if(!renderer||tab!=='tour')return;
- const w=el.clientWidth,h=el.clientHeight;if(!w||!h)return;
- const before=camera.aspect;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h);
- if(Math.abs(before-camera.aspect)>.15&&(current==='all'||current==='top'))setView(current,false);
- draw();
-}
-function visible(){
- if(!model)return;
- model.traverse(o=>{
-  if(!o.isMesh)return;
-  const p=o.userData.part||'';
-  o.visible=p==='Overhead'?false:p==='Facade'?visibleFront:['Shell'].includes(p)||visibleFurniture;
- });
- document.documentElement.dataset.front=String(visibleFront);
- document.documentElement.dataset.furniture=String(visibleFurniture);
- draw();
-}
-function zoom(m){
- if(!camera)return;cancelAnimationFrame(animation);
- const v=camera.position.clone().sub(controls.target);v.setLength(THREE.MathUtils.clamp(v.length()*m,1.35,90));camera.position.copy(controls.target).add(v);controls.update();draw();
-}
-async function full(){
- if(document.fullscreenElement){await document.exitFullscreen();return}
- if(box.classList.contains('expanded')){box.classList.remove('expanded');return}
- try{if(box.requestFullscreen){await box.requestFullscreen();return}}catch(e){}
- box.classList.add('expanded');
-}
-async function boot(){
- started=true;
- try{
-  scene=new THREE.Scene();camera=new THREE.PerspectiveCamera(38,1,.04,160);
-  renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.6));renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.04;el.appendChild(renderer.domElement);
-  controls=new THREE.OrbitControls(camera,renderer.domElement);controls.maxPolarAngle=Math.PI*.498;controls.minDistance=1.35;controls.maxDistance=90;controls.screenSpacePanning=true;controls.addEventListener('change',draw);controls.addEventListener('start',()=>cancelAnimationFrame(animation));
-  scene.add(new THREE.HemisphereLight(0xfff7e7,0xbfc9c4,1.01));let sun=new THREE.DirectionalLight(0xfff1e6,.78);sun.position.set(3,14,8);scene.add(sun);
-  const fill=new THREE.DirectionalLight(0xdfe9ff,.20);fill.position.set(8,9,-12);scene.add(fill);
-  resize();setView(current,false);new ResizeObserver(resize).observe(el);
-  let stream;const embedded=by('v4model');
-  if(embedded){const bytes=Uint8Array.from(atob(embedded.textContent.trim()),s=>s.charCodeAt(0));stream=new Blob([bytes]).stream()}
-  else{const rsp=await fetch('assets/room-v4.glb.gz');if(!rsp.ok||!rsp.body)throw new Error('GLB HTTP '+rsp.status);stream=rsp.body;}
-  const data=await new Response(stream.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
-  const loaded=await new Promise((resolve,reject)=>new THREE.GLTFLoader().parse(data,'',resolve,reject));
-  model=loaded.scene;model.traverse(o=>{if(o.isMesh&&o.material.transparent)o.material.depthWrite=false});scene.add(model);visible();by('msg').hidden=true;by('onroom').hidden=false;document.documentElement.dataset.model='ready';draw();
- }catch(e){console.error(e);document.documentElement.dataset.model='error';by('msg').textContent='这里没能加载三维模型，仍可看布局俯视图。';by('errorlink').hidden=false;}
-}
-document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>go(b.dataset.tab));
-document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
-document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
-by('zoomin').onclick=()=>zoom(.83);by('zoomout').onclick=()=>zoom(1.20);
-by('reset').onclick=()=>setView(current);
-by('full').onclick=full;
-by('front').onclick=()=>{visibleFront=!visibleFront;flag('front',visibleFront);by('front').textContent=visibleFront?'隐藏南墙':'显示南墙';visible()};
-by('furniture').onclick=()=>{visibleFurniture=!visibleFurniture;flag('furniture',visibleFurniture);by('furniture').textContent=visibleFurniture?'家具已显示':'家具已隐藏';visible()};
-by('enlarge').onclick=()=>by('big').showModal();by('close').onclick=()=>by('big').close();
-by('tourtop').onclick=()=>{current='top';go('tour');setView('top',false);};
-window.addEventListener('keydown',e=>{if(e.key==='Escape')box.classList.remove('expanded')});
-document.addEventListener('fullscreenchange',()=>{by('full').textContent=document.fullscreenElement?'退出全屏':'全屏';resize()});
-go('overview');
-</script></body></html>
-
+</script>
+</body></html>
